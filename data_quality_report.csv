@@ -1,0 +1,6 @@
+issue,affected_rows
+missing_region,1
+duplicate_transaction_id_rows,2
+nonpositive_units,1
+discount_outside_0_to_0_60,1
+inconsistent_category_case,1

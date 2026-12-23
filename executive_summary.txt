@@ -1,0 +1,8 @@
+Retail Revenue Integrity Audit
+Raw naive revenue: $363,732.20
+Validated net revenue: $363,005.92
+Revenue adjustment: $726.28
+Clean transaction count: 237
+95th-percentile large-order threshold: $3,774.52
+Large orders flagged: 12
+Top segment by profit: South / Sports / Online ($7,944.51)
